@@ -1,0 +1,38 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build SDL3 Project",
+            "command": "g++",
+            "args": [
+                "-g",
+                "dinossauro_3D.cpp",
+                "janela.cpp",
+                "rasterizar.cpp",
+                "fillpoly.cpp",
+                "iluminacao.cpp",
+                "-o",
+                "Dinossauro_3D.exe",
+                "-I./SDL3/include",
+                "-I./SDL3_ttf/include",
+                "-L./SDL3/lib",
+                "-L./SDL3_ttf/lib",
+                "-lSDL3",
+                "-lSDL3_ttf",
+                "-mwindows"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
